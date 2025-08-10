@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Navbar Example</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<style>
+  .container{
+    padding-top: 30px;
+    text-align: center;
+  }
+  .navbar-nav{
+    margin-left: 85%;
+  }
+  .Form{
+    margin-left: 10vh;
+  }
+  input{
+    width: 20%;  
+  }
+  .input{
+    margin-top: 10px;
+  }
+  button{
+    margin-top: 10px;
+    width: 20%;
+    background-color: blue;
+    border-color: blue;
+    color: white;
+  }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+<a class="navbar-brand" href="#">MyWebsite</a>
+    <div class=" navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="About.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="Contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container">
+  <h1>Welcome to My Website</h1>
+</div>
+<div class="Form">
+<h1>Login</h1>
+<input type="text" placeholder="Email">
+<br>
+<input class="input" type="text" placeholder="Password">
+<br>
+<button type="Login">Login</button>
+</div>
+</body>
+</html>
